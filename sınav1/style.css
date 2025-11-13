@@ -1,0 +1,47 @@
+.body{
+background-color: white;
+
+}
+.container{
+display: flex;
+flex-direction: column;
+justify-content: center;
+
+}
+.name{
+color: black;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+.acikla{
+
+color: rgb(124, 123, 121);
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+flex-direction: column;
+}
+
+.png{
+
+flex-direction: column;
+display: flex;
+border-radius: 50%;
+}
+
+.bilgi{
+color: rgb(124, 123, 121);
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+flex-direction: column;
+
+
+}
+
+.iletisim{
+
+
+    olor: rgb(124, 123, 121);
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+flex-direction: column;
+}
